@@ -1,6 +1,6 @@
 import React from "react";
 import { Stack, Typography } from "@mui/material";
-import Icon from "../assets/icons/gym.png";
+import FitnessCenterIcon from "@mui/icons-material/FitnessCenter";
 
 const BodyPart = ({ item, setBodyPart, bodyPart }) => {
   const isSelected = bodyPart === item;
@@ -28,11 +28,7 @@ const BodyPart = ({ item, setBodyPart, bodyPart }) => {
         window.scrollTo({ top: 1800, left: 100, behavior: "smooth" });
       }}
     >
-      <img
-        src={Icon}
-        alt="dumbbell"
-        style={{ width: "40px", height: "40px" }}
-      />
+      <FitnessCenterIcon sx={{ fontSize: 42, color: "primary.main" }} />
       <Typography
         fontSize="24px"
         fontWeight="bold"

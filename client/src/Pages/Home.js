@@ -87,14 +87,12 @@ const Home = () => {
   const handleGenerateDiet = async () => {
     setLoading(true);
     try {
-      const prompt = `
-Create a 7-day Indian bodybuilding diet plan.
-Level: ${level}
-Calories: ${calories || "2800–3200"} kcal
-Protein: ${protein || "High protein"}
-Include meals, calories, protein, hydration & workout nutrition.
-`;
-      const data = await generateDietPlan(prompt);
+      const data = await generateDietPlan({
+        level,
+        calories,
+        protein,
+        weight,
+      });
       setDietPlan(data?.dietPlan || "No plan returned");
       setSnack({
         open: true,
@@ -116,12 +114,11 @@ Include meals, calories, protein, hydration & workout nutrition.
   const handleGenerateWorkout = async () => {
     setWorkoutLoading(true);
     try {
-      const prompt = `
-Create a ${level}-level ${location} bodybuilding workout.
-Split: ${split}
-Include exercises, sets, reps, rest & recovery day.
-`;
-      const data = await generateWorkoutPlan(prompt);
+      const data = await generateWorkoutPlan({
+        level,
+        split,
+        location,
+      });
       setWorkoutPlan(data?.workoutPlan || "No workout plan returned");
       setSnack({
         open: true,
@@ -325,7 +322,7 @@ Include exercises, sets, reps, rest & recovery day.
                 <Button onClick={() => o.set("")}>Close</Button>
               </Stack>
             </Paper>
-          )
+          ),
       )}
 
       {/* EXERCISES */}

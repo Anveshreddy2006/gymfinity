@@ -23,7 +23,7 @@ const ExerciseDetail = () => {
         window.scrollTo({ top: 0, behavior: "smooth" });
 
         const raw = await fetchData(
-          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json",
         );
         const allExercises = normalizeExercises(raw);
 
@@ -40,12 +40,12 @@ const ExerciseDetail = () => {
         setExerciseVideos(localVideos);
 
         const sameTarget = allExercises.filter(
-          (item) => item.id !== current.id && item.target === current.target
+          (item) => item.id !== current.id && item.target === current.target,
         );
 
         const sameEquipment = allExercises.filter(
           (item) =>
-            item.id !== current.id && item.equipment === current.equipment
+            item.id !== current.id && item.equipment === current.equipment,
         );
 
         setTargetMuscleExercises(sameTarget);

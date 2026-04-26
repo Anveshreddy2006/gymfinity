@@ -89,7 +89,7 @@ const Navbar = () => {
         </Tooltip>
       </Stack>
 
-      {/* RIGHT SIDE (STREAK + LOGIN) */}
+      {/* RIGHT SIDE (STREAK + ACCOUNT) */}
       <Stack
         direction="row"
         spacing={2}
@@ -97,12 +97,7 @@ const Navbar = () => {
         sx={{ marginLeft: "auto" }}
       >
         {user && <StreakBadge />}
-
-        {!user ? (
-          <Button variant="outlined" onClick={() => navigate("/login")}>
-            Login
-          </Button>
-        ) : (
+        {user && (
           <Button variant="outlined" onClick={logout}>
             Logout
           </Button>

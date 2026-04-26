@@ -9,10 +9,8 @@ import Home from "./Pages/Home";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 
-import "./App.css";
+import "./assets/App.css";
 import Login from "./auth/Login";
-import { AuthContext } from "./auth/AuthContext";
-import { useContext } from "react";
 
 export const ColorModeContext = React.createContext({
   toggleColorMode: () => {},
@@ -35,7 +33,7 @@ const App = () => {
         setMode((prev) => (prev === "light" ? "dark" : "light"));
       },
     }),
-    []
+    [],
   );
 
   const theme = React.useMemo(
@@ -78,7 +76,7 @@ const App = () => {
             "'Josefin Sans', system-ui, -apple-system, 'Segoe UI', sans-serif",
         },
       }),
-    [mode]
+    [mode],
   );
 
   return (
