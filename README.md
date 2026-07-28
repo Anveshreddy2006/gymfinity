@@ -1,70 +1,332 @@
-# Getting Started with Create React App
+# 🏋️ gymfinity — AI-Powered Fitness & Diet Planner
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+FitPlan is a full-stack fitness web application built using the **MERN Stack** that helps users explore exercises and generate personalised **workout plans** and **diet plans** based on their fitness preferences.
 
-## Available Scripts
+The application integrates the **Gemini API** to dynamically generate plans according to user-selected preferences such as fitness level, workout location, and fitness goal.
 
-In the project directory, you can run:
+## 🚀 Features
 
-### `npm start`
+### 💪 Muscle-Based Exercise Library
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Users can explore exercises based on different muscle groups and learn which exercises are suitable for the body part they want to train.
 
-The page will reload when you make changes.\
-You may also see anpm ny lint errors in the console.
+Each exercise includes a **Watch on YouTube** option that redirects users to YouTube, where they can watch the exercise and understand the correct movement or technique.
 
-### `npm test`
+### 🤖 AI Workout Plan Generator
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Users can generate a personalised exercise plan by selecting preferences such as:
 
-### `npm run build`
+* **Fitness Level:** Beginner, Intermediate, Advanced
+* **Workout Location:** At Home or At Gym
+* **Fitness Goal:** Cut or Bulk
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+The selected preferences are converted into a structured prompt and sent to the **Gemini API**, which generates a workout plan tailored to the user's choices.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Users can then:
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+* View the generated workout plan
+* Save the plan
+* Download the plan as a **PDF**
 
-### `npm run eject`
+### 🥗 AI Diet Plan Generator
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+FitPlan also provides personalised diet plan generation.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Based on the user's selected preferences and fitness goals, the application sends a prompt to the **Gemini API** and generates a suitable diet plan.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Users can:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+* Generate personalised diet plans
+* Save generated plans
+* Download diet plans as **PDF files**
 
-## Learn More
+### 🎥 YouTube Exercise Integration
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Exercises include a **Watch on YouTube** button.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+When clicked, the user is redirected to YouTube to watch a video related to the selected exercise, making it easier to understand how the exercise is performed.
 
-### Code Splitting
+### 🌙 Light & Dark Mode
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+The application supports both **Light Mode** and **Dark Mode**, allowing users to switch themes based on their preference.
 
-### Analyzing the Bundle Size
+### 📱 Responsive UI
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+The interface is designed to work across different screen sizes, providing a smooth experience on desktop and mobile devices.
 
-### Making a Progressive Web App
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## 🛠️ Tech Stack
 
-### Advanced Configuration
+**Frontend**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+* React.js
+* JavaScript
+* HTML5
+* CSS3
 
-### Deployment
+**Backend**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+* Node.js
+* Express.js
 
-### `npm run build` fails to minify
+**Database**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+* MongoDB
+
+**AI Integration**
+
+* Gemini API
+
+**Other Features**
+
+* PDF generation
+* YouTube redirection
+* Light/Dark theme
+* REST APIs
+
+---
+
+## ⚙️ How It Works
+
+### Workout Plan Generation
+
+```text
+User selects preferences
+        ↓
+Beginner / Intermediate / Advanced
+        ↓
+At Home / At Gym
+        ↓
+Cut / Bulk
+        ↓
+Frontend sends request to backend
+        ↓
+Backend creates structured prompt
+        ↓
+Gemini API
+        ↓
+Personalised Workout Plan
+        ↓
+View / Save / Download as PDF
+```
+
+### Diet Plan Generation
+
+```text
+User selects preferences
+        ↓
+Fitness preferences and goal
+        ↓
+Frontend sends request to backend
+        ↓
+Backend sends prompt to Gemini API
+        ↓
+Personalised Diet Plan
+        ↓
+View / Save / Download as PDF
+```
+
+---
+
+## 📂 Project Structure
+
+```text
+gymfinity/
+│
+├── client/                  # React frontend
+│   ├── public/              # Static assets
+│   ├── src/                 # React components and application logic
+│   ├── .env.example         # Frontend environment variable template
+│   ├── package-lock.json
+│   └── package.json         # Frontend dependencies and scripts
+│
+├── server/                  # Node.js + Express backend
+│   ├── .env.example         # Backend environment variable template
+│   ├── package-lock.json
+│   ├── package.json         # Backend dependencies and scripts
+│   └── server.js            # Backend server and API logic
+│
+├── .gitignore
+└── README.md
+```
+
+> The exact structure may differ depending on the repository organisation.
+
+---
+
+## 🔄 Application Flow
+
+```text
+                    ┌──────────────┐
+                    │     User     │
+                    └──────┬───────┘
+                           │
+                    Select Preferences
+                           │
+              ┌────────────┴────────────┐
+              │                         │
+       Workout Planner             Diet Planner
+              │                         │
+              └────────────┬────────────┘
+                           │
+                     React Frontend
+                           │
+                      REST Request
+                           │
+                  Node.js + Express
+                           │
+                  Gemini API Request
+                           │
+                  AI Generated Plan
+                           │
+                     React Frontend
+                           │
+              ┌────────────┴────────────┐
+              │                         │
+          Save Plan               Download PDF
+```
+
+---
+
+## 💡 Key Highlights
+
+* Full-stack application built using the **MERN Stack**
+* Integrated **Generative AI** using Gemini API
+* Personalised workout plan generation
+* Personalised diet plan generation
+* Exercise discovery based on muscle groups
+* YouTube integration for exercise videos
+* Save generated fitness plans
+* Download workout and diet plans as PDF
+* Beginner, Intermediate, and Advanced fitness levels
+* Home and Gym workout preferences
+* Cut and Bulk fitness goals
+* Light and Dark mode support
+* Responsive user interface
+
+---
+
+## 🔐 Environment Variables
+
+Create a `.env` file in the backend directory.
+
+```env
+PORT=5000
+MONGO_URI=your_mongodb_connection_string
+GEMINI_API_KEY=your_gemini_api_key
+```
+
+**Important:** Never push the `.env` file or API keys to GitHub.
+
+---
+
+## 💻 Installation
+
+### 1. Clone the Repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+cd YOUR_PROJECT_FOLDER
+```
+
+### 2. Install Backend Dependencies
+
+```bash
+cd server
+npm install
+```
+
+### 3. Install Frontend Dependencies
+
+```bash
+cd ../client
+npm install
+```
+
+### 4. Configure Environment Variables
+
+Add the required environment variables to your backend `.env` file.
+
+### 5. Start the Backend
+
+```bash
+cd server
+npm start
+```
+
+### 6. Start the Frontend
+
+```bash
+cd client
+npm start
+```
+
+Then open the application in your browser.
+
+---
+
+## 📸 Screenshots
+
+Add screenshots of your application here so recruiters can understand the project quickly.
+
+### Home Page
+
+<!-- Add Home Page screenshot here -->
+
+### Exercise Library
+
+<!-- Add Exercise Library screenshot here -->
+
+### Workout Plan Generator
+
+<!-- Add Workout Generator screenshot here -->
+
+### Generated Workout Plan
+
+<!-- Add Generated Workout Plan screenshot here -->
+
+### Diet Plan Generator
+
+<!-- Add Diet Generator screenshot here -->
+
+### Dark Mode
+
+<!-- Add Dark Mode screenshot here -->
+
+---
+
+## 🎯 Project Objective
+
+The goal of FitPlan is to combine **full-stack web development and Generative AI** to create a fitness platform that provides personalised workout and diet recommendations.
+
+Instead of providing the same fitness plan to every user, FitPlan uses user-selected preferences to dynamically generate plans through the Gemini API.
+
+---
+
+## 🔮 Future Improvements
+
+* User authentication and profiles
+* Track completed workouts
+* Workout progress dashboard
+* Weight and fitness progress tracking
+* Calorie and macronutrient tracking
+* Favourite exercises
+* Exercise history
+* Improved AI recommendations based on previous plans
+
+---
+
+## 👨‍💻 Author
+
+**P. Anvesh Reddy**
+
+GitHub: `Anveshreddy2006`
+
+LinkedIn: `padidam-anvesh-reddy`
+
+---
+
+## ⭐ Support
+
+If you found this project useful or interesting, consider giving the repository a ⭐.
