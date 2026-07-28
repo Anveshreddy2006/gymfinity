@@ -268,31 +268,35 @@ Then open the application in your browser.
 
 ## 📸 Screenshots
 
-Add screenshots of your application here so recruiters can understand the project quickly.
+
 
 ### Home Page
 
-<!-- Add Home Page screenshot here -->
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/24e16376-05be-4f37-897c-6d8196d697f3" />
+
 
 ### Exercise Library
 
-<!-- Add Exercise Library screenshot here -->
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e04738b4-547f-49d8-88a4-2d656bcb3813" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9ab588e6-c726-4783-9a41-ad5d54489c40" />
+
 
 ### Workout Plan Generator
 
-<!-- Add Workout Generator screenshot here -->
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/dccd361e-5b95-4ffd-971e-9c0f3e117a5d" />
+
 
 ### Generated Workout Plan
 
-<!-- Add Generated Workout Plan screenshot here -->
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2d1c6cb7-4b23-4703-99e5-ee38bc987eaa" />
 
-### Diet Plan Generator
 
-<!-- Add Diet Generator screenshot here -->
 
 ### Dark Mode
 
-<!-- Add Dark Mode screenshot here -->
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8b3d09b0-9f40-4351-a938-717e3ceb5a3d" />
+
 
 ---
 
